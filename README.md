@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I build open source, Markdown-first apps and Obsidian plugins that keep your data yours.
+
+## Supporters
+
+Thank you to everyone who supports this work through [GitHub Sponsors](https://github.com/sponsors/CodyBontecou) and [Ko-fi](https://ko-fi.com/codybontecou).
+
+<!-- supporters: $10/month = name, $25/month = name + link, $100/month = logo + link -->
+
+_No names here yet. [Become the first](https://github.com/sponsors/CodyBontecou)._
